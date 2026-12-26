@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=200&section=header&text=Kulyas&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=TypeScript%20%C2%B7%20Discord%20%C2%B7%20Desktop%20%C2%B7%20API&descAlignY=58" width="100%" alt="Kulyas" />
 
-**Sade fikir, temiz kod, çalışan ürün.** · *Simple ideas, clean code, working products.*
-
 [🇹🇷 Türkçe](#-türkçe) · [🇬🇧 English](#-english) · [🚀 Projeler / Projects](#-projeler--projects)
 
 </div>
@@ -12,25 +10,11 @@
 
 ## 🇹🇷 Türkçe
 
-Merhaba, ben **Kulyas**. Günlük hayatta gerçekten işe yarayacak araçlar yapmayı seviyorum: sunucu yöneten botlar, küçük işletmelere yönelik API'ler ve masaüstü uygulamaları.
-
-**Bir projede önem verdiklerim**
-
-- **Kolay kurulum:** birkaç komutla çalışmalı.
-- **Güvenlik:** şifre ve token asla koda girmez.
-- **Açık belge:** Türkçe ve İngilizce anlatım.
-- **Dürüstlük:** yapamadığı şeyi yapıyormuş gibi göstermez.
+Merhaba, ben **Kulyas**. TypeScript ile Discord botları, masaüstü uygulamaları ve API'ler yapıyorum.
 
 ## 🇬🇧 English
 
-Hi, I’m **Kulyas**. I enjoy building tools that are useful in everyday life: bots that help run servers, APIs for small businesses and desktop apps.
-
-**What I care about**
-
-- **Easy setup:** a few commands and it runs.
-- **Security:** no passwords or tokens in the code.
-- **Clear docs:** in Turkish and English.
-- **Honesty:** no features that only pretend to work.
+Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScript.
 
 ## 🛠️ Teknolojiler / Tech stack
 
@@ -62,8 +46,8 @@ Hi, I’m **Kulyas**. I enjoy building tools that are useful in everyday life: b
 🇬🇧 A Windows app to inspect and compare YouTube channels.
 
 ### ✂️ [randevu-api](https://github.com/cankulyas/randevu-api)
-🇹🇷 Berber ve kuaförler için çifte rezervasyonu engelleyen randevu API'si.
-🇬🇧 A booking API for barbers that prevents double bookings.
+🇹🇷 Berber ve kuaförler için randevu API'si.
+🇬🇧 A booking API for barbers.
 
 ### 🩺 [uptime-bekcisi](https://github.com/cankulyas/uptime-bekcisi)
 🇹🇷 Sitelerini izler, çökünce Discord'dan uyarır.
@@ -74,8 +58,6 @@ Hi, I’m **Kulyas**. I enjoy building tools that are useful in everyday life: b
 <div align="center">
 
 📫 **Discord:** @cankulyas
-
-💡 *Fikrin varsa yaz · Got an idea? Say hi.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:0f0c29&height=100&section=footer" width="100%" alt="" />
 
