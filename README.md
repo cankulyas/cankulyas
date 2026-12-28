@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=200&section=header&text=Kulyas&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=TypeScript%20%C2%B7%20Discord%20%C2%B7%20Desktop%20%C2%B7%20API&descAlignY=58" width="100%" alt="Kulyas" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=200&section=header&text=Kulyas&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=TypeScript%20%C2%B7%20Discord%20%C2%B7%20Web%20%C2%B7%20API&descAlignY=58" width="100%" alt="Kulyas" />
 
 [🇹🇷 Türkçe](#-türkçe) · [🇬🇧 English](#-english) · [🚀 Projeler / Projects](#-projeler--projects)
 
@@ -10,11 +10,11 @@
 
 ## 🇹🇷 Türkçe
 
-Merhaba, ben **Kulyas**. TypeScript ile Discord botları, masaüstü uygulamaları ve API'ler yapıyorum.
+Merhaba, ben **Kulyas**. Discord botları, web siteleri, masaüstü uygulamaları ve API'ler yapıyorum.
 
 ## 🇬🇧 English
 
-Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScript.
+Hi, I’m **Kulyas**. I build Discord bots, websites, desktop apps and APIs.
 
 ## 🛠️ Teknolojiler / Tech stack
 
@@ -22,6 +22,7 @@ Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScrip
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -36,6 +37,7 @@ Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScrip
 ![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=electron&logoColor=white)
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
@@ -46,6 +48,18 @@ Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScrip
 </div>
 
 ## 🚀 Projeler / Projects
+
+### 💬 [forum](https://github.com/cankulyas/forum)
+🇹🇷 Framework kullanmadan yazılmış PHP forumu.
+🇬🇧 A PHP forum written without a framework.
+
+### 📊 [site-stats](https://github.com/cankulyas/site-stats)
+🇹🇷 Tek satır kodla, çerezsiz ziyaretçi istatistikleri.
+🇬🇧 Cookie-free visitor statistics with one line of code.
+
+### 🤝 [friend-quiz](https://github.com/cankulyas/friend-quiz) · [▶](https://cankulyas.github.io/friend-quiz/)
+🇹🇷 Arkadaşın seni ne kadar tanıyor? Testini hazırla, linki gönder.
+🇬🇧 How well do your friends know you? Make a quiz and send the link.
 
 ### 🎁 [free-games](https://github.com/cankulyas/free-games)
 🇹🇷 Epic ve Steam'de oyun bedava olunca Discord'a haber verir.
@@ -61,7 +75,7 @@ Hi, I’m **Kulyas**. I build Discord bots, desktop apps and APIs with TypeScrip
 
 ### ✂️ [randevu-api](https://github.com/cankulyas/randevu-api)
 🇹🇷 Berber ve kuaförler için randevu API'si.
-🇬🇧 A booking API for barbers.
+🇬🇧 A booking API for barbers and hairdressers.
 
 ### 🩺 [uptime-bekcisi](https://github.com/cankulyas/uptime-bekcisi)
 🇹🇷 Sitelerini izler, çökünce Discord'dan uyarır.
